@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T15:24:30Z",
+ "generatedAt": "2026-12-07T15:16:41Z",
  "categories": [
   {
    "name": "Groente & fruit",
@@ -97,6 +97,20 @@
      "firstSeen": "2026-11-02"
     },
     {
+     "name": "Bio aardappels kruimig",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp24b168c216114ecdaade5de4791f4ec1.png",
+     "url": "https://www.lidl.nl/p/bio-aardappels-kruimig/p11214360",
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "name": "Bio aardappels vastkokend",
+     "brand": "MATRIKET",
+     "image": "https://www.lidl.nl/assets/gcp54dc848c53134bb4bf79e26c02ed7617.png",
+     "url": "https://www.lidl.nl/p/matriket-bio-aardappels-vastkokend/p11029415",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Bio bananen",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp980ecf08423541f38df35b43a463d8b6.png",
@@ -160,6 +174,13 @@
      "firstSeen": "2026-11-02"
     },
     {
+     "name": "Bio rode bieten",
+     "brand": "BIO ORGANIC",
+     "image": "https://www.lidl.nl/assets/gcpe3d42287f2ad4c68bbbe2c94791e6d99.png",
+     "url": "https://www.lidl.nl/p/bio-organic-bio-rode-bieten/p11266448",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Blauwe bessen",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp838cd7d2e2d646f5a8fa3f7c72114436.png",
@@ -217,10 +238,10 @@
     },
     {
      "name": "Conference peer",
-     "brand": "RYNECZEK LIDLA",
+     "brand": null,
      "image": "https://www.lidl.nl/assets/gcp22a4a27c51b64df0ab26bdaccb75201b.png",
-     "url": "https://www.lidl.nl/p/ryneczek-lidla-conference-peer/p11030061",
-     "firstSeen": "2026-11-23"
+     "url": "https://www.lidl.nl/p/conference-peer/p11030061",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Conference peren",
@@ -378,10 +399,10 @@
     },
     {
      "name": "Kastanjechampignons",
-     "brand": null,
+     "brand": "QUALITÉ SUISSE",
      "image": "https://www.lidl.nl/assets/gcp601a0f799e54472ab19395355859fe74.png",
-     "url": "https://www.lidl.nl/p/kastanjechampignons/p11151168",
-     "firstSeen": "2026-11-02"
+     "url": "https://www.lidl.nl/p/qualite-suisse-kastanjechampignons/p11151168",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Kiwi bessen",
@@ -720,6 +741,13 @@
      "firstSeen": "2026-11-23"
     },
     {
+     "name": "Spitskool",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp71e6d106dc4e403dabc647d494f09fd3.png",
+     "url": "https://www.lidl.nl/p/spitskool/p11214416",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Spruiten",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp5f225f8e3c244496bab856bf3a4c74e2.png",
@@ -774,6 +802,13 @@
      "image": "https://www.lidl.nl/assets/gcpad90b3ea424f4b0aafba4fffdd874c1a.png",
      "url": "https://www.lidl.nl/p/witte-kool/p11235232",
      "firstSeen": "2026-11-02"
+    },
+    {
+     "name": "Wortels",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp187321c8a34e421d9367c2122db228b5.png",
+     "url": "https://www.lidl.nl/p/wortels/p11151142",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Zoete aardappels",
@@ -978,11 +1013,11 @@
      "firstSeen": "2026-11-09"
     },
     {
-     "name": "Donuts salted caramel & noten",
+     "name": "Donuts à la crème brûlée",
      "brand": null,
-     "image": "https://www.lidl.nl/assets/gcpb053a120c4f64df49c5e5d1dfb270f4e.png",
-     "url": "https://www.lidl.nl/p/donuts-salted-caramel-noten/p11331315",
-     "firstSeen": "2026-11-23"
+     "image": "https://www.lidl.nl/assets/gcp58623fb9a394416a8f568041f1bc9889.png",
+     "url": "https://www.lidl.nl/p/donuts-a-la-creme-brulee/p11331340",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Eiwitrijkbrood",
@@ -1095,6 +1130,13 @@
      "image": "https://www.lidl.nl/assets/gcpdd42e16df9b94936aee6fc37d9de17e4.png",
      "url": "https://www.lidl.nl/p/belbake-kruidkoek-bakmix/p11557545",
      "firstSeen": "2026-11-16"
+    },
+    {
+     "name": "Luxe stol",
+     "brand": "Deluxe",
+     "image": "https://www.lidl.nl/assets/gcp361f822af8ab4529b8e64dd99a42a709.png",
+     "url": "https://www.lidl.nl/p/deluxe-luxe-stol/p11317660",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Luxe volkorenbollen",
@@ -1214,6 +1256,13 @@
      "image": "https://www.lidl.nl/assets/gcp4f2f52521aa44876828750c3ab720a5b.png",
      "url": "https://www.lidl.nl/p/reuze-rozijnenkrentenbollen/p11561182",
      "firstSeen": "2026-11-09"
+    },
+    {
+     "name": "Roomboter croissants",
+     "brand": "Tastino",
+     "image": "https://www.lidl.nl/assets/gcp122a4112e6a1426e8e827d86911bfcaf.png",
+     "url": "https://www.lidl.nl/p/tastino-roomboter-croissants/p11317684",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Roombotercroissant",
@@ -1373,8 +1422,8 @@
      "name": "Volkoren roggebrood gesneden",
      "brand": "Tastino",
      "image": "https://www.lidl.nl/assets/gcpfaa74405c87b49499c830c1d8552b777.png",
-     "url": "https://www.lidl.nl/p/volkoren-roggebrood-gesneden/p11008268",
-     "firstSeen": "2026-11-09"
+     "url": "https://www.lidl.nl/p/tastino-volkoren-roggebrood-gesneden/p11008268",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Volkorenbollen",
@@ -1433,13 +1482,6 @@
      "firstSeen": "2026-11-09"
     },
     {
-     "name": "Witte tijgergarnalen",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp2353a63e9548403aaae9eae6b9193d17.png",
-     "url": "https://www.lidl.nl/p/witte-tijgergarnalen/p11332611",
-     "firstSeen": "2026-11-30"
-    },
-    {
      "name": "Worstenbroodjes",
      "brand": "Tastino",
      "image": "https://www.lidl.nl/assets/gcp7ae4331c50be4031a098e8597dda767c.png",
@@ -1495,13 +1537,6 @@
      "firstSeen": "2026-11-16"
     },
     {
-     "name": "Bio kipdijfilet",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp14ed020729c04c378f2be7e93cc7c644.png",
-     "url": "https://www.lidl.nl/p/bio-kipdijfilet/p11355013",
-     "firstSeen": "2026-11-23"
-    },
-    {
      "name": "Biologische zalmfilet met huid",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp24407f962d4b4c6691446041f11d86ff.png",
@@ -1520,13 +1555,6 @@
      "brand": "Vemondo",
      "image": "https://www.lidl.nl/assets/gcp97d6fac0d67a474882b71c350687f94f.png",
      "url": "https://www.lidl.nl/p/vemondo-champignon-burger/p11559978",
-     "firstSeen": "2026-11-16"
-    },
-    {
-     "name": "Chipolataworstjes",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp78fb2c60c60c40329aeaafd0909ca2b0.png",
-     "url": "https://www.lidl.nl/p/chipolataworstjes/p11317755",
      "firstSeen": "2026-11-16"
     },
     {
@@ -1579,11 +1607,11 @@
      "firstSeen": "2026-11-16"
     },
     {
-     "name": "Gelderse rookworstletter",
+     "name": "Gelderse rookworst",
      "brand": "Zwagerman",
-     "image": "https://www.lidl.nl/assets/gcpeaae80ef2ebc41cc96f37a28b115bc90.png",
-     "url": "https://www.lidl.nl/p/zwagerman-gelderse-rookworstletter/p11559956",
-     "firstSeen": "2026-11-23"
+     "image": "https://www.lidl.nl/assets/gcpc0864736852e41d3b4d39200d955adcd.png",
+     "url": "https://www.lidl.nl/p/zwagerman-gelderse-rookworst/p11306103",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Gemarineerde pangasiusfilets citroen-knoflook",
@@ -1595,9 +1623,9 @@
     {
      "name": "Gemengd gehakt",
      "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp5545186196134638bab4d16b0f588d43.png",
-     "url": "https://www.lidl.nl/p/gemengd-gehakt/p11563124",
-     "firstSeen": "2026-11-16"
+     "image": "https://www.lidl.nl/assets/gcp9366611ca83a48e89d4921820a8b2bfa.png",
+     "url": "https://www.lidl.nl/p/gemengd-gehakt/p11309757",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Gepaneerde Alaska koolvis",
@@ -1630,9 +1658,9 @@
     {
      "name": "Gerookte zalm",
      "brand": "Nautica",
-     "image": "https://www.lidl.nl/assets/gcpcce7d488367a40f6b4f71e12eb0c01fa.png",
-     "url": "https://www.lidl.nl/p/nautica-gerookte-zalm/p11001517",
-     "firstSeen": "2026-11-16"
+     "image": "https://www.lidl.nl/assets/gcp07e437c9c8d44215a343aac724f97d84.png",
+     "url": "https://www.lidl.nl/p/nautica-gerookte-zalm/p11000271",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Gourmetmini knoflookgarnalen",
@@ -1689,6 +1717,13 @@
      "image": "https://www.lidl.nl/assets/gcp5ca40b878149449a86f6a57d9dbe9dc0.png",
      "url": "https://www.lidl.nl/p/indische-stijl-kipsterballetjes/p11559492",
      "firstSeen": "2026-11-16"
+    },
+    {
+     "name": "John West tonijnstukken",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp5f500e5812e049f3a2c6af191ac76b92.png",
+     "url": "https://www.lidl.nl/p/john-west-tonijnstukken/p11563289",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Kabeljauwburgers",
@@ -1758,13 +1793,6 @@
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp9c2823913cb6449090cfcedbfc43d18f.png",
      "url": "https://www.lidl.nl/p/kipfilet/p11318025",
-     "firstSeen": "2026-11-09"
-    },
-    {
-     "name": "Kipfilet naturel",
-     "brand": "Zwagerman",
-     "image": "https://www.lidl.nl/assets/gcp97257f9814a24e47a4289bea66f1592a.png",
-     "url": "https://www.lidl.nl/p/zwagerman-kipfilet-naturel/p11562268",
      "firstSeen": "2026-11-09"
     },
     {
@@ -1985,18 +2013,18 @@
      "firstSeen": "2026-11-16"
     },
     {
+     "name": "Scharrelkipfilets",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp38787e6ed2d14979b7c31940a78b372a.png",
+     "url": "https://www.lidl.nl/p/scharrelkipfilets/p11353742",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Schnitzel",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp48711ceef2af49d09c6398bfd92dc15e.png",
      "url": "https://www.lidl.nl/p/schnitzel/p11558764",
      "firstSeen": "2026-11-16"
-    },
-    {
-     "name": "Schol",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp5552a1228dde4bfd8690ff27d92db10e.png",
-     "url": "https://www.lidl.nl/p/schol/p11317786",
-     "firstSeen": "2026-11-23"
     },
     {
      "name": "Schouderkarbonades",
@@ -2013,13 +2041,6 @@
      "firstSeen": "2026-11-30"
     },
     {
-     "name": "Slavink hybride",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp42a6313231ce4629a984adcead4a879d.png",
-     "url": "https://www.lidl.nl/p/slavink-hybride/p11322576",
-     "firstSeen": "2026-11-23"
-    },
-    {
      "name": "Slavinken",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcpb413dd71fe7c4522a82316ddad01abde.png",
@@ -2027,11 +2048,11 @@
      "firstSeen": "2026-11-23"
     },
     {
-     "name": "Soepballetjes",
+     "name": "Speklapjes",
      "brand": null,
-     "image": "https://www.lidl.nl/assets/gcpf294ce61fe2d4708b0c48c4892e4bc1b.png",
-     "url": "https://www.lidl.nl/p/soepballetjes/p11558728",
-     "firstSeen": "2026-11-23"
+     "image": "https://www.lidl.nl/assets/gcpab1fba7a91ae4eeaa6f7bb843da290fb.png",
+     "url": "https://www.lidl.nl/p/speklapjes/p11317877",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Speklappen",
@@ -2081,13 +2102,6 @@
      "image": "https://www.lidl.nl/assets/gcp8f2654023eb84a4884653747ccd41a63.png",
      "url": "https://www.lidl.nl/p/vemondo-vega-balletjes/p11560292",
      "firstSeen": "2026-11-16"
-    },
-    {
-     "name": "Verse rookworst",
-     "brand": "Zwagerman",
-     "image": "https://www.lidl.nl/assets/gcpb008df24ad1c4db19695892dcd4df82d.png",
-     "url": "https://www.lidl.nl/p/zwagerman-verse-rookworst/p11322143",
-     "firstSeen": "2026-11-23"
     },
     {
      "name": "Verse zalmfilet zonder huid",
@@ -2180,6 +2194,13 @@
      "firstSeen": "2026-11-23"
     },
     {
+     "name": "Gegrilde beenham",
+     "brand": "Zwagerman",
+     "image": "https://www.lidl.nl/assets/gcpc6052e275a6b4a1e96531977aa86cdaf.png",
+     "url": "https://www.lidl.nl/p/zwagerman-gegrilde-beenham/p11322223",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Hamblokjes",
      "brand": "Zwagerman",
      "image": "https://www.lidl.nl/assets/gcp9e1efd8d11814271973126457270da2a.png",
@@ -2199,6 +2220,13 @@
      "image": "https://www.lidl.nl/assets/gcpb041f378b94d4549a6739c9c96b15383.png",
      "url": "https://www.lidl.nl/p/belbake-schenkstroop/p11317678",
      "firstSeen": "2026-11-16"
+    },
+    {
+     "name": "Walnoten honing broodje",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp1e24a1e4c80a4fcdbf20d496530d8410.png",
+     "url": "https://www.lidl.nl/p/walnoten-honing-broodje/p11000155",
+     "firstSeen": "2026-12-07"
     }
    ]
   },
@@ -2228,6 +2256,13 @@
      "firstSeen": "2026-11-09"
     },
     {
+     "name": "Goudse belegen stuk 48+",
+     "brand": "Milbona",
+     "image": "https://www.lidl.nl/assets/gcpb60165f7f05b49478fa49c8a30464111.png",
+     "url": "https://www.lidl.nl/p/milbona-goudse-belegen-stuk-48/p11360122",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Goudse extra belegen plakken",
      "brand": "Milbona",
      "image": "https://www.lidl.nl/assets/gcp82d8b6bcb6b6463484a35f2a52510a39.png",
@@ -2240,13 +2275,6 @@
      "image": "https://www.lidl.nl/assets/gcp0fb5de7588284279ae99cca4c0c4512f.png",
      "url": "https://www.lidl.nl/p/ham-kaascroissant/p11028686",
      "firstSeen": "2026-11-09"
-    },
-    {
-     "name": "HEKS'NKAAS Original",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcpcc1074a5efb049ffa0cf3c55e4f43628.png",
-     "url": "https://www.lidl.nl/p/heks-nkaas-original/p11563459",
-     "firstSeen": "2026-11-23"
     },
     {
      "name": "Kaasbroodje",
@@ -2282,6 +2310,13 @@
      "image": "https://www.lidl.nl/assets/gcp531d2789db1743e49e3c9feb5cb71555.png",
      "url": "https://www.lidl.nl/p/kwekkeboom-old-amsterdam-croquetten/p11322436",
      "firstSeen": "2026-11-23"
+    },
+    {
+     "name": "Plakken belegen Gouda kaas 48+",
+     "brand": "Milbona",
+     "image": "https://www.lidl.nl/assets/gcpf5829d02c86148c6a5d2a5befbf917f5.png",
+     "url": "https://www.lidl.nl/p/milbona-plakken-belegen-gouda-kaas-48/p11323340",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Plakken Goudse jonge kaas",
@@ -2323,6 +2358,13 @@
      "image": "https://www.lidl.nl/assets/gcp2b1d55d1e0ad4f84b6eef14d9091a077.png",
      "url": "https://www.lidl.nl/p/chocomel-halfvol/p11560225",
      "firstSeen": "2026-11-23"
+    },
+    {
+     "name": "Fristi rood fruit",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp15ea3e0786984710ba671bd93dfd7d43.png",
+     "url": "https://www.lidl.nl/p/fristi-rood-fruit/p11559921",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Lactosevrije houdbare melk",
@@ -2428,6 +2470,13 @@
      "image": "https://www.lidl.nl/assets/gcp87b4d786fc0b47c7bdba0325f78ec0f8.png",
      "url": "https://www.lidl.nl/p/sondey-uxe-roomboterselectie/p11317671",
      "firstSeen": "2026-11-30"
+    },
+    {
+     "name": "Vlaaitje met gele room",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp46de9bf14efe4a45951bf936de7fefc8.png",
+     "url": "https://www.lidl.nl/p/vlaaitje-met-gele-room/p11304753",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Vloeibare margarine olijf",
@@ -2604,18 +2653,18 @@
      "firstSeen": "2026-11-23"
     },
     {
-     "name": "Sushi family tray",
-     "brand": "select & go",
-     "image": "https://www.lidl.nl/assets/gcpcf837a47df0a4c1cb944526701416e5a.png",
-     "url": "https://www.lidl.nl/p/select-go-sushi-family-tray/p11008351",
-     "firstSeen": "2026-11-16"
-    },
-    {
      "name": "Turkse pizza's",
      "brand": "Trattoria Alfredo",
      "image": "https://www.lidl.nl/assets/gcp6582e1e6f4274d3b8b3407bb1243f38a.png",
      "url": "https://www.lidl.nl/p/trattoria-alfredo-turkse-pizza-s/p11323860",
      "firstSeen": "2026-11-23"
+    },
+    {
+     "name": "Verse mini-calzone Margherita",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp8f3d1c7f17394f6197398950feb0062b.png",
+     "url": "https://www.lidl.nl/p/verse-mini-calzone-margherita/p11001850",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Verspakket ovenschotel prei-kerrie",
@@ -2812,10 +2861,10 @@
     },
     {
      "name": "Bospaddenstoelensoep",
-     "brand": "Deluxe",
+     "brand": "Kania",
      "image": "https://www.lidl.nl/assets/gcp85c085ae3c0b4569af166eb8cf5f6a2e.png",
-     "url": "https://www.lidl.nl/p/deluxe-bospaddenstoelensoep/p11561018",
-     "firstSeen": "2026-11-30"
+     "url": "https://www.lidl.nl/p/kania-bospaddenstoelensoep/p11561018",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Champignonsoep in zak",
@@ -2915,13 +2964,6 @@
      "firstSeen": "2026-11-16"
     },
     {
-     "name": "Nanning ontbijtkoek",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp4146f636ffc741ecbbf5cae817312515.png",
-     "url": "https://www.lidl.nl/p/nanning-ontbijtkoek/p11662899",
-     "firstSeen": "2026-11-23"
-    },
-    {
      "name": "Ontbijtkoek gesneden vezelrijk volkoren",
      "brand": "Tastino",
      "image": "https://www.lidl.nl/assets/gcp92d3c8d9d9f043a8bddeb6d0b9b4a986.png",
@@ -2989,6 +3031,13 @@
      "image": "https://www.lidl.nl/assets/gcpd6fbebe7f28045ac93642e0f3122ff74.png",
      "url": "https://www.lidl.nl/p/koffiebroodjes/p11039938",
      "firstSeen": "2026-11-09"
+    },
+    {
+     "name": "Koffiecapsules viola",
+     "brand": "Bellarom",
+     "image": "https://www.lidl.nl/assets/gcp8e599f28f02e429a83cf246c9ce0a362.png",
+     "url": "https://www.lidl.nl/p/bellarom-koffiecapsules-viola/p11007492",
+     "firstSeen": "2026-12-07"
     }
    ]
   },
@@ -3044,6 +3093,13 @@
      "image": "https://www.lidl.nl/assets/gcp8de765a21b7d430eb1ba4851d6cf866d.png",
      "url": "https://www.lidl.nl/p/pop-dots-chocolade-hazelnoot/p11007112",
      "firstSeen": "2026-11-30"
+    },
+    {
+     "name": "Roze fondant pencees",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp8b780e9e008f47579d714eba8be2b973.png",
+     "url": "https://www.lidl.nl/p/roze-fondant-pencees/p11559795",
+     "firstSeen": "2026-12-07"
     }
    ]
   },
@@ -3064,6 +3120,13 @@
      "image": "https://www.lidl.nl/assets/gcp87a55293c8b34f8ab6a1cbce0d0d4f55.png",
      "url": "https://www.lidl.nl/p/sondey-banketbakkersspeculaas/p11557147",
      "firstSeen": "2026-11-30"
+    },
+    {
+     "name": "Belgische boterwafels",
+     "brand": "Sondey",
+     "image": "https://www.lidl.nl/assets/gcp04271a93ef1d4f6b9b3c65a410cbaf3a.png",
+     "url": "https://www.lidl.nl/p/sondey-belgische-boterwafels/p11030372",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Bio rozijnen",
@@ -3101,11 +3164,25 @@
      "firstSeen": "2026-11-16"
     },
     {
+     "name": "Cashewnoten gezouten",
+     "brand": "Alesto",
+     "image": "https://www.lidl.nl/assets/gcpf14bd477aaf64af88fb7d174939cc769.png",
+     "url": "https://www.lidl.nl/p/alesto-cashewnoten-gezouten/p11024580",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Chocoladebiscuits puur/wit",
      "brand": "Sondey",
      "image": "https://www.lidl.nl/assets/gcp79c8b47bd1d143d5ae413306317e4445.png",
      "url": "https://www.lidl.nl/p/sondey-chocoladebiscuits-puur-wit/p11002387",
      "firstSeen": "2026-11-30"
+    },
+    {
+     "name": "Croky chips",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpdccf22ccdbb447a8a7ccd4781fa55a48.png",
+     "url": "https://www.lidl.nl/p/croky-chips/p11563244",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Crunchy haverkoeken",
@@ -3120,6 +3197,20 @@
      "image": "https://www.lidl.nl/assets/gcp726077196b51456a992f75fbf87d2ee7.png",
      "url": "https://www.lidl.nl/p/sondey-digestives/p11329110",
      "firstSeen": "2026-11-30"
+    },
+    {
+     "name": "Eierkoeken",
+     "brand": "Sondey",
+     "image": "https://www.lidl.nl/assets/gcpd69d4e4715e749348f87a6cd2003c67a.png",
+     "url": "https://www.lidl.nl/p/sondey-eierkoeken/p11317705",
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "name": "Flatchips",
+     "brand": "CROKY",
+     "image": "https://www.lidl.nl/assets/gcp5f27c89553534e89aac48996dfe9cb28.png",
+     "url": "https://www.lidl.nl/p/croky-flatchips/p11563072",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Gesuikerde chocobiscuits",
@@ -3220,13 +3311,6 @@
      "firstSeen": "2026-11-30"
     },
     {
-     "name": "Pretzel",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp361cfe18745344368258951f6e694443.png",
-     "url": "https://www.lidl.nl/p/pretzel/p11029269",
-     "firstSeen": "2026-11-09"
-    },
-    {
      "name": "Roomboter speculaasmolens",
      "brand": "Sondey",
      "image": "https://www.lidl.nl/assets/gcp4116ea097fa849bc93309bbe8b12bbd1.png",
@@ -3303,6 +3387,13 @@
      "firstSeen": "2026-11-02"
     },
     {
+     "name": "Fruitsiroop",
+     "brand": "Solevita",
+     "image": "https://www.lidl.nl/assets/gcpbf7d9c0dbfa54c33a8ea09fc74dbde7a.png",
+     "url": "https://www.lidl.nl/p/solevita-fruitsiroop/p11444629",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Healthy Fit isotonic drink lemon",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp3dba2a83da1a4b99a210aecfe1bb2365.png",
@@ -3352,13 +3443,6 @@
      "firstSeen": "2026-11-30"
     },
     {
-     "name": "Spa Reine",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp122ddf1b9af14255be7be410b082ef66.png",
-     "url": "https://www.lidl.nl/p/spa-reine/p11306461",
-     "firstSeen": "2026-11-23"
-    },
-    {
      "name": "Tikkie tropical",
      "brand": "Solevita",
      "image": "https://www.lidl.nl/assets/gcpfb339fe2536b433fb4460cbb6d267349.png",
@@ -3384,13 +3468,6 @@
      "image": "https://www.lidl.nl/assets/gcpe133690728eb4b1bbee3a1989e6e16c1.png",
      "url": "https://www.lidl.nl/p/argus-argus-bier/p11322575",
      "firstSeen": "2026-11-30"
-    },
-    {
-     "name": "AUS Chardonnay",
-     "brand": "Cimarossa",
-     "image": "https://www.lidl.nl/assets/gcp692dc7865aee43cba7614679bbae294c.png",
-     "url": "https://www.lidl.nl/p/cimarosa-aus-chardonnay/p11265836",
-     "firstSeen": "2026-11-23"
     },
     {
      "name": "Easy Street IPA",
@@ -3435,20 +3512,6 @@
      "firstSeen": "2026-11-30"
     },
     {
-     "name": "Grolsch Kanon",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcp349d795effb343e1b52579eede738357.png",
-     "url": "https://www.lidl.nl/p/grolsch-kanon/p11562646",
-     "firstSeen": "2026-11-23"
-    },
-    {
-     "name": "Grolsch pilsener",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcpa190574763164e3e996b9635499aa15e.png",
-     "url": "https://www.lidl.nl/p/grolsch-pilsener/p11562614",
-     "firstSeen": "2026-11-23"
-    },
-    {
      "name": "Hertog Jan",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcpa1908e7247284b1aa072ccfc428023a8.png",
@@ -3456,11 +3519,18 @@
      "firstSeen": "2026-11-30"
     },
     {
-     "name": "IT Prosecco DOC Frizzante",
-     "brand": "Allini",
-     "image": "https://www.lidl.nl/assets/gcp70a5ea4ec95d49fea561453a740a58b3.png",
-     "url": "https://www.lidl.nl/p/allini-it-prosecco-doc-frizzante/p11121337",
-     "firstSeen": "2026-11-23"
+     "name": "Hertog Jan 0.0",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp042d82c389de4bbd81a7a07a07ed9fc4.png",
+     "url": "https://www.lidl.nl/p/hertog-jan-0-0/p11317837",
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "name": "IT Primitivo Puglia IGT",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp6ca58f10acfe4abdbe8c97d30d1d3dd8.png",
+     "url": "https://www.lidl.nl/p/it-primitivo-puglia-igt/p11003785",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Kordaat 0,0%",
@@ -3480,8 +3550,8 @@
      "name": "Kordaat Radler 0,0%",
      "brand": "Kordaat",
      "image": "https://www.lidl.nl/assets/gcpb0d97e0325b24d13b80f8f65f657ba52.png",
-     "url": "https://www.lidl.nl/p/kordaat-radler-0-0/p11341004",
-     "firstSeen": "2026-11-09"
+     "url": "https://www.lidl.nl/p/kordaat-kordaat-radler-0-0/p11341004",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Kordaat radler grapefruit 0.0%",
@@ -3517,6 +3587,13 @@
      "image": "https://www.lidl.nl/assets/gcp9b9b12625c284e8cafd3ab3c2123570d.png",
      "url": "https://www.lidl.nl/p/kordaat-krat-kordaat/p11317759",
      "firstSeen": "2026-11-09"
+    },
+    {
+     "name": "Leffe Blond 0.0",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpf416f04b38814987b672a27ffd34240f.png",
+     "url": "https://www.lidl.nl/p/leffe-blond-0-0/p11306113",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Mexicaans bier",
@@ -3708,10 +3785,10 @@
     },
     {
      "name": "Rundvleeskroketten",
-     "brand": "BizBiz",
+     "brand": "Chef Select",
      "image": "https://www.lidl.nl/assets/gcp56bae71b7e5b4352a900ac9b6d042eda.png",
-     "url": "https://www.lidl.nl/p/rundvleeskroketten/p11322264",
-     "firstSeen": "2026-11-23"
+     "url": "https://www.lidl.nl/p/chef-select-rundvleeskroketten/p11322264",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Verse boerenfriet",
@@ -3783,6 +3860,13 @@
      "firstSeen": "2026-11-16"
     },
     {
+     "name": "All-in-1 vaatwastabletten",
+     "brand": "W5",
+     "image": "https://www.lidl.nl/assets/gcpb9d13bc0cde94fd0b2490ffecf235389.png",
+     "url": "https://www.lidl.nl/p/w5-all-in-1-vaatwastabletten/p11263574",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Allesreiniger",
      "brand": "W5",
      "image": "https://www.lidl.nl/assets/gcpa276c6fdf51a4bf09d2401d941e361bb.png",
@@ -3801,13 +3885,6 @@
      "brand": "Purio",
      "image": "https://www.lidl.nl/assets/gcpd9a72816944d4576b99ab82d1b5afbe8.png",
      "url": "https://www.lidl.nl/p/purio-composteerbare-vuilniszakken/p11254197",
-     "firstSeen": "2026-11-16"
-    },
-    {
-     "name": "Dikke bleek",
-     "brand": "W5",
-     "image": "https://www.lidl.nl/assets/gcpe42411058f064bb29c748939f0abed39.png",
-     "url": "https://www.lidl.nl/p/w5-dikke-bleek/p11455889",
      "firstSeen": "2026-11-16"
     },
     {
@@ -3897,9 +3974,9 @@
     {
      "name": "Toiletpapier 3-laags",
      "brand": "Floralys",
-     "image": "https://www.lidl.nl/assets/gcp16e8a28784784cb2a823f491253e39ae.png",
-     "url": "https://www.lidl.nl/p/floralys-toiletpapier-3-laags/p11209960",
-     "firstSeen": "2026-11-16"
+     "image": "https://www.lidl.nl/assets/gcp1fb534725d75473caa3721d2a32a9941.png",
+     "url": "https://www.lidl.nl/p/floralys-toiletpapier-3-laags/p11006049",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Toiletpapier 4-laags",
@@ -4222,11 +4299,11 @@
      "firstSeen": "2026-11-23"
     },
     {
-     "name": "Max s world krokante hondenbrokken",
+     "name": "Max s world hondenpate",
      "brand": null,
      "image": null,
-     "url": "https://www.lidl.nl/p/max-s-world-krokante-hondenbrokken/p11679279",
-     "firstSeen": "2026-11-23"
+     "url": "https://www.lidl.nl/p/max-s-world-hondenpate/p11713650",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Premium hondenpaté",
@@ -4311,11 +4388,25 @@
      "firstSeen": "2026-11-02"
     },
     {
+     "name": "Amaryllis in glas",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp0b4a18f1a501460e84c314f2ef39f527.png",
+     "url": "https://www.lidl.nl/p/amaryllis-in-glas/p11351154",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Boerenbruin half Lang Lekker",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp190de128460c44fa929b9518c16d056a.png",
      "url": "https://www.lidl.nl/p/boerenbruin-half-lang-lekker/p11309709",
      "firstSeen": "2026-11-09"
+    },
+    {
+     "name": "Boerenbruin heel",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpb545197809624cc98836d04f407a9640.png",
+     "url": "https://www.lidl.nl/p/boerenbruin-heel/p11309710",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Camaro Caliente",
@@ -4346,6 +4437,13 @@
      "firstSeen": "2026-11-16"
     },
     {
+     "name": "Ciprus in sneeuwpopbeker",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpae223ac424a248cf94ae25b615169ccd.png",
+     "url": "https://www.lidl.nl/p/ciprus-in-sneeuwpopbeker/p11499123",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Crackling Ballz",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp0674ca82ae0947e3ad3340e3ca778880.png",
@@ -4365,6 +4463,13 @@
      "image": "https://www.lidl.nl/assets/gcpb7a40e0f9b754bdaa89f9a14dda77543.png",
      "url": "https://www.lidl.nl/p/crackling-specials/p12232560",
      "firstSeen": "2026-11-02"
+    },
+    {
+     "name": "Den in kerstpot",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp01e6a9cfa4b44f83a6defd1ff8787d53.png",
+     "url": "https://www.lidl.nl/p/den-in-kerstpot/p11499131",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Dr. Oetker Ristorante 4 kazen",
@@ -4493,6 +4598,13 @@
      "firstSeen": "2026-11-30"
     },
     {
+     "name": "Iglo Fish Cuisine",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpc903cec347534810936271a62d945cf8.png",
+     "url": "https://www.lidl.nl/p/iglo-fish-cuisine/p11322270",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Kampioentje",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp4d868fbd9d7e4d7583dbeaad75d23018.png",
@@ -4507,11 +4619,39 @@
      "firstSeen": "2026-11-30"
     },
     {
+     "name": "Kerstdonut",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp18f5b825d2c043d3911e7e2045d9f018.png",
+     "url": "https://www.lidl.nl/p/kerstdonut/p11005936",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Kerstster",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcp43fde392494348a28062f500aa334f8f.png",
      "url": "https://www.lidl.nl/p/kerstster/p11041153",
      "firstSeen": "2026-11-23"
+    },
+    {
+     "name": "Kerstster in rendierpot",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp46c36907936d42f19f39814a3be0267e.png",
+     "url": "https://www.lidl.nl/p/kerstster-in-rendierpot/p11499200",
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "name": "Kerstster XXL",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpe9304e820f2d4b0e9f4aa37bfd3a9455.png",
+     "url": "https://www.lidl.nl/p/kerstster-xxl/p11041163",
+     "firstSeen": "2026-12-07"
+    },
+    {
+     "name": "Kerststukje",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcpb39be111ab0a463ba75e41462b73e33a.png",
+     "url": "https://www.lidl.nl/p/kerststukje/p11209619",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Kids Pyro Assortiment",
@@ -4535,6 +4675,13 @@
      "firstSeen": "2026-11-09"
     },
     {
+     "name": "Mini kerstster",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp1eb9b390e7424780b55af69d456e2cfc.png",
+     "url": "https://www.lidl.nl/p/mini-kerstster/p11150355",
+     "firstSeen": "2026-12-07"
+    },
+    {
      "name": "Neon Nitro's",
      "brand": null,
      "image": "https://www.lidl.nl/assets/gcpf92bbabc2a8948059172027396af303a.png",
@@ -4547,6 +4694,13 @@
      "image": "https://www.lidl.nl/assets/gcp5e7e4d8609f74c3590a3154f1a679180.png",
      "url": "https://www.lidl.nl/p/new-year-s-ultimate-box/p11070379",
      "firstSeen": "2026-11-16"
+    },
+    {
+     "name": "Nordmann takken",
+     "brand": null,
+     "image": "https://www.lidl.nl/assets/gcp499f3fc5d85241679678cb29cd48e54c.png",
+     "url": "https://www.lidl.nl/p/nordmann-takken/p11208844",
+     "firstSeen": "2026-12-07"
     },
     {
      "name": "Parrano snippers",
@@ -4568,13 +4722,6 @@
      "image": "https://www.lidl.nl/assets/gcpcb88f736510c4d608db8c0e7f5225e0b.png",
      "url": "https://www.lidl.nl/p/petit-pain-wit/p11559134",
      "firstSeen": "2026-11-09"
-    },
-    {
-     "name": "Popdots caramel",
-     "brand": null,
-     "image": "https://www.lidl.nl/assets/gcpac62495fa6484552951da596684ed311.png",
-     "url": "https://www.lidl.nl/p/popdots-caramel/p11330915",
-     "firstSeen": "2026-11-23"
     },
     {
      "name": "Pyro Predator",
